@@ -1,0 +1,292 @@
+/* .booking-flow-wrapper{
+  display: flex;
+
+}
+.booking-container1 {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.section {
+  border: 1px solid #ecca08;
+  border-radius: 10px;
+  margin-bottom: 50px;
+  padding: 20px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-number {
+  width: 30px;
+  height: 30px;
+  background: black;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  margin-right: 10px;
+}
+
+.edit-button {
+  background: none;
+  border: none;
+  color: black;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.contact-form p {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.phone-input {
+  display: flex;
+  align-items: center;
+}
+
+.phone-input span {
+  background: #f0f0f0;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 5px 0 0 5px;
+}
+
+.phone-input input {
+  border-radius: 0 5px 5px 0;
+  flex: 1;
+}
+
+.promo-code {
+  margin-top: 20px;
+}
+
+.promo-code h3 {
+  margin-bottom: 5px;
+}
+
+.promo-code a {
+  color: green;
+  text-decoration: underline;
+}
+
+.next-button, .book-button {
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contact-summary p {
+  margin: 5px 0;
+}
+
+.payment-methods label {
+  display: block;
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.total-price {
+  margin-top: 20px;
+}
+
+.total-price h3 {
+  font-size: 22px;
+}
+
+.total-price p {
+  color: #777;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+ */
+
+ .booking-flow-wrapper {
+  display: flex;
+  /* justify-content: space-between;  */
+  justify-content: space-evenly;
+  gap: 20px; /* Gap between the two columns */
+  margin-top: 20px;
+}
+
+.booking-container1 {
+  flex: 0 0 60%; /* Take 60% of the width */
+  max-width: 700px;
+  padding: 20px;
+}
+
+.booking-summary-card {
+  flex: 0 0 35%; /* Take 35% of the width */
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ecca08;
+}
+
+.section {
+  border: 1px solid #ecca08;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-number {
+  width: 30px;
+  height: 30px;
+  background: black;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  margin-right: 10px;
+}
+
+.edit-button {
+  background: none;
+  border: none;
+  color: black;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.contact-form p {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.phone-input {
+  display: flex;
+  align-items: center;
+}
+
+.phone-input span {
+  background: #f0f0f0;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 5px 0 0 5px;
+}
+
+.phone-input input {
+  border-radius: 0 5px 5px 0;
+  flex: 1;
+}
+
+.promo-code {
+  margin-top: 20px;
+}
+
+.promo-code h3 {
+  margin-bottom: 5px;
+}
+
+.promo-code a {
+  color: green;
+  text-decoration: underline;
+}
+
+.next-button, .book-button {
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contact-summary p {
+  margin: 5px 0;
+}
+
+.payment-methods label {
+  display: block;
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.total-price {
+  margin-top: 20px;
+}
+
+.total-price h3 {
+  font-size: 22px;
+}
+
+.total-price p {
+  color: #777;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.booking-summary-card h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.summary-item {
+  margin-bottom: 10px;
+}
+
+.summary-item strong {
+  font-weight: bold;
+}
+
+.total {
+  font-size: 20px;
+  color: #ecca08;
+  font-weight: bold;
+}

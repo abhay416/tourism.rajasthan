@@ -1,0 +1,144 @@
+
+.booking-container {
+  padding: 1.2rem 1.5rem;
+  max-width: 42rem;
+  margin: 0 auto;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(165, 42, 42, 0.3);
+    /* for sticky */
+    position: sticky;
+    top: 90px; 
+    z-index: 10;
+    background: white;
+}
+.booking-title{
+  display: flex;
+  gap: 0.5rem;
+}
+.booking-heading {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+.booking-label{
+  font-style: 2.5rem;
+  font-weight: 500;
+  color:#0b2727;
+}
+.booking-option-card{
+  border:2px solid orange;
+  padding:0.75rem;
+  border-radius: 0.5rem;
+}
+
+.booking-date-travellers{
+  display: flex;
+  gap:2rem;
+  margin-bottom: 1rem;
+}
+.booking-date-travellers input{
+  padding:0.2rem 1rem;
+  border:1px solid rgba(165, 42, 42, 0.3);
+  outline:none;
+  border-radius: 2rem;
+}
+.booking-date-travellers .group{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.booking-date-travellers .book-icon{
+  height: 2rem;
+ font-size: 2rem;
+ margin-bottom: 1rem;
+ 
+}
+.booking-cancellation-box{
+  background-color: rgb(241, 221, 180);
+  padding:0.5rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+.booking-cancellation-box strong{
+  text-decoration: underline;
+  cursor: pointer;
+}
+.booking-option-header{
+  display: flex;
+  gap:5rem;
+}
+.booking-option-label{
+  color:#0b2727;
+}
+/* .booking-option-header input{
+  font-style: 2rem;
+  color: #0b2727;
+} */
+.custom-radio {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border: 2px solid black;
+  border-radius: 50%;
+  position: relative;
+  cursor: pointer;
+  /* margin-left: 10px; */
+}
+
+.custom-radio:checked::before {
+  content: "";
+  position: absolute;
+  top: 5.5px;
+  left: 5px;
+  width: 10px;
+  height: 10px;
+  background-color: black;
+  border-radius: 50%;
+}
+.booking-option-card{
+  margin-bottom: 1rem;
+}
+.booking-option-card p{
+  margin: 0;
+  padding: 0;
+  color: #0b2727;
+}
+.booking-times button{
+  background-color:white;
+  color:#0b2727;
+  border: 1px solid orange;
+  padding:0.25rem 1rem;
+  margin: 0.5rem;
+}
+.booking-times button:active{
+  color:white;
+  background-color: orange;
+}
+.booking-show-toggle,.booking-toggle-link{
+  cursor: pointer;
+}
+
+.booking-reserve-button button{
+  width: 100%;
+  padding:0.5rem 2rem;
+  border: none;
+  border-radius: 2rem;
+  margin-top: 0.75rem;
+}
+.booking-reserve-button button:hover{
+  background-color: rgb(229, 176, 77);
+}
+.booking-help-box{
+  background-color:#e9eaed ;
+  padding:1rem;
+  margin-top: 0.75rem;
+  border-radius: 0.5rem;
+  position: sticky;
+  
+  z-index: 5;
+  /* display: none; hidden on mobile by default */
+}
+
+
+

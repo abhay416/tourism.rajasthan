@@ -1,0 +1,19 @@
+.pagination span{
+  width: 2rem;
+  height: 2rem;
+  padding: 2rem;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border:1px solid #faa935;
+  color:#0b2727;
+  font-style: 1.1rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.active_page{
+  background: #faa935;
+  color: #fff !important;
+}
